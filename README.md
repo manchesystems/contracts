@@ -21,7 +21,7 @@ forge test -vv
 - `commit(uint64,uint64,bytes32,bytes32)`: authorized publisher commits evidence and receives a record ID.
 - `getEvidence(bytes32)`: returns stored metadata or reverts for an unknown ID.
 
-Records cannot be altered or deleted. The owner cannot be transferred in this baseline. Do not deploy without review, independent audit, and explicit authorization. No deployed address is claimed. Solidity compiler and test suite are configured; results must be verified in CI.
+Records cannot be altered or deleted. The owner cannot be transferred in this baseline. Do not deploy without review, independent audit, and explicit authorization. No deployed address is claimed. Initial Solidity compilation and tests passed in [GitHub Actions](https://github.com/manchesystems/contracts/actions/runs/49949275664). Future changes must pass CI.
 
 [Architecture](https://github.com/manchesystems/docs) · [Website](https://manchesystems.pro) · [X](https://x.com/MancheSystemsHQ)
 
